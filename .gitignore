@@ -1,0 +1,29 @@
+# Local development and temporary output
+node_modules/
+_site/
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# Local credentials and real user data
+.env
+.env.*
+!.env.example
+personal-backups/
+private/
+submission/
+*.local.json
+
+# Course attachments and scratch work are not public project sources
+upload/
+work/
+
+# Optional verification output and Python caches
+test-results/
+__pycache__/
+*.pyc

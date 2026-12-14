@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or its design documentation, please cite this project."
+type: software
+title: "WarrantyMate: A User-Centered Web Application for Personal Warranty Management"
+authors:
+  - family-names: Zhao
+    given-names: Wendi
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+abstract: >-
+  A single-user, browser-based warranty management prototype developed for a
+  Human-Computer Interaction course. The project includes product records,
+  understandable warranty status, configurable in-app reminders, local JSON
+  backup and restore, responsive interface designs, and requirements traceability.
+keywords:
+  - human-computer interaction
+  - user experience
+  - warranty management
+  - web application
+  - local storage
