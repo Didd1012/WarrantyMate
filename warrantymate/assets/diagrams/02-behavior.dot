@@ -1,0 +1,32 @@
+digraph Behavior {
+rankdir=TB;
+graph [fontname="DejaVu Sans", bgcolor="white", pad="0.3", nodesep="0.38", ranksep="0.65", dpi=190];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, margin="0.17,0.12", fillcolor="#F1F6F4", color="#C5D7D0", fontcolor="#183A35", penwidth=1.1];
+edge [fontname="DejaVu Sans", fontsize=10, color="#5E756D", fontcolor="#425D53", arrowsize=0.7, penwidth=1.1];
+start [shape=circle, label="", width=.17, fillcolor="#173F36", style=filled];
+home [label="Dashboard\nLoad records and review warnings", fillcolor="#173F36", fontcolor=white];
+list [label="My Products\nSearch / filter / sort", fillcolor="#E7F1ED"];
+details [label="Warranty Details\nDates / status / notes"];
+form [label="Add / Edit Product\nInput and expiry preview"];
+delete [label="Confirm deletion\nName the product", fillcolor="#FFF2D7", color="#DBBF7B"];
+backup [label="Backup & Restore\nChoose file or export", fillcolor="#EAF0F8", color="#BDCDE0"];
+review [label="Review valid import\nCount and replacement warning", fillcolor="#FFF2D7", color="#DBBF7B"];
+start -> home [label="open / read local data"];
+home -> form [label="add"];
+home -> list [label="browse"];
+home -> backup [label="backup"];
+list -> list [label="change criteria"];
+list -> details [label="open"];
+details -> form [label="edit"];
+form -> form [label="invalid input or\nwrite failure:\nretain + explain", color="#A34A33", fontcolor="#A34A33"];
+form -> details [label="save committed"];
+details -> delete [label="delete"];
+delete -> details [label="cancel",style=dashed];
+delete -> list [label="delete committed"];
+backup -> backup [label="export / invalid file"];
+backup -> review [label="validated JSON"];
+review -> backup [label="cancel",style=dashed];
+review -> list [label="replace committed"];
+{rank=same; form; list; backup;}
+{rank=same; details; review;}
+}

@@ -1,0 +1,91 @@
+{
+  "accessed": "2026-12-14",
+  "word_count_method": "Whitespace-delimited words in annotation only; bibliographic entries and URLs excluded.",
+  "references": [
+    {
+      "id": 1,
+      "authors": "Norman, D. A.",
+      "year": 2013,
+      "title": "The Design of Everyday Things: Revised and Expanded Edition",
+      "publication": "Basic Books",
+      "type": "Book",
+      "url": "https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/",
+      "annotation": "Norman explains how discoverability, signifiers, feedback, and conceptual models shape understandable interactions. WarrantyMate applies these ideas through explicit action labels, a visible expiration preview, and immediate save feedback. The book also supports treating predictable mistakes as design opportunities. It provides a conceptual foundation rather than evidence that this particular prototype is usable; that judgment requires observing intended users completing realistic tasks.",
+      "word_count": 61
+    },
+    {
+      "id": 2,
+      "authors": "Nielsen, J.",
+      "year": 1994,
+      "title": "Enhancing the explanatory power of usability heuristics",
+      "publication": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '94), pp. 152–158. ACM",
+      "type": "Conference paper",
+      "doi": "10.1145/191666.191729",
+      "url": "https://doi.org/10.1145/191666.191729",
+      "verification_url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "full_text_url": "https://static.aminer.org/pdf/PDF/000/089/679/enhancing_the_explanatory_power_of_usability_heuristics.pdf",
+      "annotation": "This conference paper analyzes how usability heuristics explain previously identified interface problems. Its treatment of visible status, user control, error prevention, and recognition informs WarrantyMate's design review. Specific applications include readable warranty labels, cancellable confirmation dialogs, and search recovery controls. Heuristics are used to identify plausible risks, not to replace participant testing or justify an unsupported claim of measured improvement.",
+      "word_count": 60
+    },
+    {
+      "id": 3,
+      "authors": "Shneiderman, B., Plaisant, C., Cohen, M., Jacobs, S., Elmqvist, N., and Diakopoulos, N.",
+      "year": 2016,
+      "title": "Designing the User Interface: Strategies for Effective Human-Computer Interaction",
+      "publication": "6th edition. Pearson. Published April 20, 2016; copyright 2017",
+      "type": "Book",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/Shneiderman-Designing-the-User-Interface-Strategies-for-Efective-Human-Computer-Interaction-6th-Edition/P200000003485?view=educator",
+      "annotation": "This textbook connects interface principles with design processes, expert review, and usability testing. It supports organizing WarrantyMate around predictable tasks and evaluating the resulting interactions systematically. The planned study therefore examines completion, mistakes, interpretation, and subjective ease across a complete workflow. The source is broad HCI guidance; the particular participant targets and task thresholds in this report are project decisions, not findings quoted from the book.",
+      "word_count": 66
+    },
+    {
+      "id": 4,
+      "authors": "World Wide Web Consortium",
+      "year": 2024,
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "publication": "W3C Recommendation, December 12, 2024",
+      "type": "Web standard",
+      "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+      "annotation": "WCAG supplies testable accessibility criteria for web content. Relevant design checks include keyboard operation, visible focus, sufficient contrast, meaningful labels, error identification, reflow, and communicating status without color alone. WarrantyMate uses these criteria to guide interface construction and review. A small set of automated and manual checks cannot establish full conformance, so this report treats accessibility as an explicit design objective with remaining evaluation work.",
+      "word_count": 65
+    },
+    {
+      "id": 5,
+      "authors": "MDN contributors",
+      "year": "n.d.",
+      "title": "Window: localStorage property",
+      "publication": "MDN Web Docs. Accessed December 14, 2026",
+      "type": "Technical documentation",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "annotation": "The official API documentation explains origin-specific browser storage, persistence across sessions, private browsing behavior, and possible access failures. These constraints directly affect the user's mental model of saving. WarrantyMate therefore distinguishes local saving from backup, explains that devices do not synchronize, and reports storage failures. JSON export provides a portable copy, while serving the app over HTTP avoids relying on undefined behavior for local file URLs.",
+      "word_count": 66
+    },
+    {
+      "id": 6,
+      "authors": "Warracker contributors",
+      "year": "n.d.",
+      "title": "Warracker: Open-source warranty tracker",
+      "publication": "Official GitHub repository. Accessed December 14, 2026",
+      "type": "Related open-source system",
+      "url": "https://github.com/sassanix/Warracker",
+      "annotation": "Warracker provides a relevant comparison through centralized warranty records, document storage, search, and proactive alerts. Its broader scope helps define what a small course prototype should prioritize. WarrantyMate uses this project as a functional reference while implementing its own browser-only interface and storage model. No Warracker code or visual assets are incorporated; the reference acknowledges prior work without implying identical functionality or affiliation.",
+      "word_count": 63
+    }
+  ],
+  "project_sources": [
+    {
+      "id": "S1",
+      "title": "WarrantyMate: Project Part 2 — Requirements Discovery and Specification",
+      "author": "Zhao Wendi",
+      "date": "2026-11-18",
+      "provenance": "User-supplied CST_P2_赵文帝.docx; reports two interviews dated November 9, 2026. Used as supplied, without independently re-verifying interviews."
+    },
+    {
+      "id": "S2",
+      "title": "Project Part 3 design assignment",
+      "provenance": "User-supplied image (Figure 2 in the request). Specifies sections 0–5, abstract100–120 words, at least4 interface snapshots,1 alternative,4 annotations50–80 words for one student."
+    }
+  ],
+  "abstract_word_count": 110,
+  "report_total_whitespace_words": 5131
+}

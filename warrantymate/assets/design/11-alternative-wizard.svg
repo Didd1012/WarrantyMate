@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect width="1440" height="960" fill="#F7F7F2"/>
+<rect x="0" y="0" width="1440" height="92" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="38" y="57" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#172F3A" text-anchor="start">WarrantyMate</text>
+<text x="1403" y="54" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#AE3E3E" text-anchor="end">ALTERNATIVE B  /  NOT SELECTED</text>
+<text x="161" y="156" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="700" fill="#172F3A" text-anchor="start">Register a new product</text>
+<text x="161" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#64746F" text-anchor="start">A mandatory multi-step wizard with final review.</text>
+<line x1="221" y1="251" x2="444" y2="251" stroke="#DCE4DE" stroke-width="3"/>
+<rect x="173" y="230" width="42" height="42" rx="21" fill="#186A59" stroke="#186A59" stroke-width="1"/>
+<text x="194" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="194" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="middle">Product</text>
+<line x1="499" y1="251" x2="722" y2="251" stroke="#DCE4DE" stroke-width="3"/>
+<rect x="451" y="230" width="42" height="42" rx="21" fill="#186A59" stroke="#186A59" stroke-width="1"/>
+<text x="472" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="472" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="middle">Warranty</text>
+<line x1="777" y1="251" x2="1000" y2="251" stroke="#DCE4DE" stroke-width="3"/>
+<rect x="729" y="230" width="42" height="42" rx="21" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="750" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#64746F" text-anchor="middle">3</text>
+<text x="750" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">Details</text>
+<rect x="1007" y="230" width="42" height="42" rx="21" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="1028" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#64746F" text-anchor="middle">4</text>
+<text x="1028" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">Review</text>
+<rect x="161" y="344" width="1118" height="379" rx="16" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="192" y="387" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#172F3A" text-anchor="start">Step 2 of 4 · Warranty dates</text>
+<text x="192" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="start">Purchase date *</text>
+<rect x="192" y="454" width="500" height="48" rx="8" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="207" y="485" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#172F3A" text-anchor="start">2026-12-14</text>
+<text x="734" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="start">Warranty duration (months) *</text>
+<rect x="734" y="454" width="515" height="48" rx="8" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="749" y="485" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#172F3A" text-anchor="start">12</text>
+<text x="192" y="558" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#186A59" text-anchor="start">Estimated expiration: 14 Dec 2027</text>
+<text x="192" y="590" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">You will review all details before saving.</text>
+<rect x="192" y="643" width="128" height="44" rx="9" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="256.0" y="671" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="middle">Back</text>
+<rect x="1061" y="643" width="187" height="44" rx="9" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="1154.5" y="671" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Next: Details</text>
+<rect x="161" y="755" width="542" height="135" rx="14" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="183" y="787" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">What this alternative does well</text>
+<text x="183" y="814" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Reduces simultaneous fields and provides a guided sequence for</text>
+<text x="183" y="837" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">unfamiliar users.</text>
+<rect x="725" y="755" width="554" height="135" rx="14" fill="#FFF1D6" stroke="none" stroke-width="1"/>
+<text x="747" y="787" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">Reason it was not selected</text>
+<text x="747" y="814" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Four simple required fields do not need four steps. Revisiting</text>
+<text x="747" y="837" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">earlier inputs adds navigation and separates the date preview from</text>
+<text x="747" y="860" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">the full record.</text>
+<text x="270" y="940" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" fill="#64746F" text-anchor="start">STATIC INTERFACE DESIGN  /  Fictional sample data  /  Illustrative date: 14 Dec 2026</text>
+</svg>

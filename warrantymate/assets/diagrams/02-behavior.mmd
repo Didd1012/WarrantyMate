@@ -1,0 +1,21 @@
+stateDiagram-v2
+  [*] --> Dashboard: Open / load records
+  Dashboard --> Products: Browse
+  Products --> Products: Search / filter / sort
+  Products --> Details: Open
+  Details --> Products: Back
+  Dashboard --> Form: Add
+  Details --> Form: Edit
+  Form --> Form: Invalid or write failure / show errors
+  Form --> Details: Validate and persist / saved
+  Form --> Products: Cancel new record / confirm discard
+  Form --> Details: Cancel edit / confirm discard
+  Details --> DeleteConfirmation: Delete
+  DeleteConfirmation --> Details: Cancel
+  DeleteConfirmation --> Products: Confirm and persist
+  Dashboard --> Backup: Backup and restore
+  Backup --> Backup: Export / download requested
+  Backup --> ImportReview: Valid JSON / preview count
+  Backup --> Backup: Invalid JSON / preserve records
+  ImportReview --> Backup: Cancel
+  ImportReview --> Products: Confirm replacement and persist

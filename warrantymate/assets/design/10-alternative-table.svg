@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect width="1440" height="960" fill="#F7F7F2"/>
+<rect x="0" y="0" width="1440" height="92" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="38" y="57" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#172F3A" text-anchor="start">WarrantyMate</text>
+<text x="1403" y="54" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#AE3E3E" text-anchor="end">ALTERNATIVE A  /  NOT SELECTED</text>
+<text x="38" y="151" font-family="DejaVu Sans,Arial,sans-serif" font-size="33" font-weight="700" fill="#172F3A" text-anchor="start">All records</text>
+<text x="38" y="183" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#64746F" text-anchor="start">Table-first management with inline editing and bulk actions.</text>
+<rect x="1213" y="123" width="189" height="44" rx="9" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="1307.5" y="151" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ New record</text>
+<rect x="38" y="216" width="1364" height="75" rx="12" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="61" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#64746F" text-anchor="start">Search records…</text>
+<text x="635" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#172F3A" text-anchor="start">All categories  ▾</text>
+<text x="892" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#172F3A" text-anchor="start">All statuses  ▾</text>
+<text x="1222" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#AE3E3E" text-anchor="start">Bulk delete</text>
+<rect x="38" y="315" width="1364" height="47" rx="6" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="62" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start"></text>
+<text x="93" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Product</text>
+<text x="330" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Category</text>
+<text x="518" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Purchase</text>
+<text x="688" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Months</text>
+<text x="846" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Expiry</text>
+<text x="1007" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Days</text>
+<text x="1157" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Status</text>
+<text x="1293" y="345" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#172F3A" text-anchor="start">Actions</text>
+<rect x="38" y="362" width="1364" height="62" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="38" y1="424" x2="1402" y2="424" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Everyday smartwatch</text>
+<text x="330" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Digital</text>
+<text x="518" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">16 Dec 2025</text>
+<text x="688" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">12</text>
+<text x="846" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">16 Dec 2026</text>
+<text x="1007" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">2</text>
+<text x="1157" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Expiring</text>
+<text x="1293" y="400" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="424" width="1364" height="62" rx="0" fill="#FAFBF9" stroke="none" stroke-width="1"/>
+<line x1="38" y1="486" x2="1402" y2="486" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Wireless earbuds</text>
+<text x="330" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Digital</text>
+<text x="518" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">19 Dec 2025</text>
+<text x="688" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">12</text>
+<text x="846" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">19 Dec 2026</text>
+<text x="1007" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">5</text>
+<text x="1157" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Expiring</text>
+<text x="1293" y="462" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="486" width="1364" height="62" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="38" y1="548" x2="1402" y2="548" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Washing machine</text>
+<text x="330" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Appliance</text>
+<text x="518" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">01 Jan 2025</text>
+<text x="688" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">24</text>
+<text x="846" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">01 Jan 2027</text>
+<text x="1007" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">18</text>
+<text x="1157" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Expiring</text>
+<text x="1293" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="548" width="1364" height="62" rx="0" fill="#FAFBF9" stroke="none" stroke-width="1"/>
+<line x1="38" y1="610" x2="1402" y2="610" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Electric kettle</text>
+<text x="330" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Appliance</text>
+<text x="518" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">02 Dec 2025</text>
+<text x="688" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">12</text>
+<text x="846" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">02 Dec 2026</text>
+<text x="1007" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">-12</text>
+<text x="1157" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Expired</text>
+<text x="1293" y="586" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="610" width="1364" height="62" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="38" y1="672" x2="1402" y2="672" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Mirrorless camera</text>
+<text x="330" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Personal</text>
+<text x="518" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">14 Mar 2026</text>
+<text x="688" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">12</text>
+<text x="846" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">14 Mar 2027</text>
+<text x="1007" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">90</text>
+<text x="1157" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Active</text>
+<text x="1293" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="672" width="1364" height="62" rx="0" fill="#FAFBF9" stroke="none" stroke-width="1"/>
+<line x1="38" y1="734" x2="1402" y2="734" stroke="#DCE4DE" stroke-width="1"/>
+<text x="62" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">□</text>
+<text x="93" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Everyday laptop</text>
+<text x="330" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Digital</text>
+<text x="518" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">11 Aug 2025</text>
+<text x="688" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">24</text>
+<text x="846" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">11 Aug 2027</text>
+<text x="1007" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">240</text>
+<text x="1157" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Active</text>
+<text x="1293" y="710" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#172F3A" text-anchor="start">Edit  /  ×</text>
+<rect x="38" y="779" width="654" height="111" rx="14" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="60" y="811" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">What this alternative does well</text>
+<text x="60" y="838" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Supports scanning many records and repeated edits on a wide desktop screen.</text>
+<rect x="714" y="779" width="688" height="111" rx="14" fill="#FFF1D6" stroke="none" stroke-width="1"/>
+<text x="736" y="811" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">Reason it was not selected</text>
+<text x="736" y="838" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Dense columns compete with urgent reminders; narrow screens need a different</text>
+<text x="736" y="861" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">arrangement. Bulk actions add recovery demands.</text>
+<text x="270" y="940" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" fill="#64746F" text-anchor="start">STATIC INTERFACE DESIGN  /  Fictional sample data  /  Illustrative date: 14 Dec 2026</text>
+</svg>

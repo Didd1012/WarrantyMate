@@ -1,0 +1,9 @@
+flowchart TB
+  U["Individual user"] --> UI["Pages and navigation"]
+  subgraph B["Browser application"]
+    UI <--> C["Interaction controller"]
+    C <--> D["Validation and date/status functions"]
+    C <--> S["localStorage"]
+    UI -.-> P["Level 2 design previews"]
+  end
+  D <--> F["Local JSON and CSV files"]

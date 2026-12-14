@@ -1,0 +1,91 @@
+{
+  "format": "warrantymate-backup",
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-14T12:00:00.000Z",
+  "products": [
+    {
+      "id": "demo-earbuds",
+      "name": "Wireless earbuds",
+      "category": "Digital devices",
+      "purchaseDate": "2025-12-19",
+      "warrantyMonths": 12,
+      "reminderDays": 7,
+      "brand": "Sound Studio",
+      "channel": "Online store",
+      "price": "799.00",
+      "notes": "Fictional demo record. Order reference: DEMO-001.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "demo-washing-machine",
+      "name": "Front-load washing machine",
+      "category": "Home appliances",
+      "purchaseDate": "2025-01-01",
+      "warrantyMonths": 24,
+      "reminderDays": 30,
+      "brand": "HomeWorks",
+      "channel": "Appliance store",
+      "price": "3299.00",
+      "notes": "Fictional demo record. After-sales contact: see the original retailer receipt.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "demo-laptop",
+      "name": "Everyday laptop",
+      "category": "Digital devices",
+      "purchaseDate": "2025-08-11",
+      "warrantyMonths": 24,
+      "reminderDays": 7,
+      "brand": "Northstar",
+      "channel": "Brand website",
+      "price": "6799.00",
+      "notes": "Fictional demo record. Keep your original purchase receipt separately.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "demo-camera",
+      "name": "Mirrorless camera",
+      "category": "Personal items",
+      "purchaseDate": "2026-03-14",
+      "warrantyMonths": 12,
+      "reminderDays": 7,
+      "brand": "Fieldcraft",
+      "channel": "Camera store",
+      "price": "4499.00",
+      "notes": "Fictional demo record.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "demo-kettle",
+      "name": "Electric kettle",
+      "category": "Home appliances",
+      "purchaseDate": "2025-12-02",
+      "warrantyMonths": 12,
+      "reminderDays": 7,
+      "brand": "HomeWorks",
+      "channel": "Department store",
+      "price": "199.00",
+      "notes": "Fictional demo record.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "demo-watch",
+      "name": "Everyday smartwatch",
+      "category": "Digital devices",
+      "purchaseDate": "2025-12-16",
+      "warrantyMonths": 12,
+      "reminderDays": 7,
+      "brand": "Northstar",
+      "channel": "Online store",
+      "price": "1299.00",
+      "notes": "Fictional demo record.",
+      "createdAt": "2026-12-14T12:00:00.000Z",
+      "updatedAt": "2026-12-14T12:00:00.000Z"
+    }
+  ]
+}

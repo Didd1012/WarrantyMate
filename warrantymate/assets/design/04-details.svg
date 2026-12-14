@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect width="1440" height="960" fill="#F7F7F2"/>
+<rect x="0" y="0" width="232" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="232" y1="0" x2="232" y2="960" stroke="#DCE4DE" stroke-width="1"/>
+<rect x="25" y="34" width="38" height="42" rx="12" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="44" y="63" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">W</text>
+<text x="75" y="56" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#172F3A" text-anchor="start">WarrantyMate</text>
+<text x="75" y="77" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="400" fill="#64746F" text-anchor="start">A little peace of mind.</text>
+<text x="25" y="130" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="700" fill="#64746F" text-anchor="start">YOUR WORKSPACE</text>
+<text x="33" y="185" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#64746F" text-anchor="start">01</text>
+<text x="66" y="185" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#172F3A" text-anchor="start">Dashboard</text>
+<rect x="16" y="215" width="200" height="49" rx="10" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="33" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#186A59" text-anchor="start">02</text>
+<text x="66" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#186A59" text-anchor="start">My Products</text>
+<text x="33" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#64746F" text-anchor="start">+</text>
+<text x="66" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#172F3A" text-anchor="start">Add Product</text>
+<text x="33" y="368" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#64746F" text-anchor="start">03</text>
+<text x="66" y="368" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#172F3A" text-anchor="start">Backup &amp; Restore</text>
+<text x="33" y="429" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#64746F" text-anchor="start">04</text>
+<text x="66" y="429" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#172F3A" text-anchor="start">Explore concepts</text>
+<rect x="18" y="727" width="196" height="150" rx="14" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="40" y="759" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">Local by design</text>
+<text x="40" y="786" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Export a backup to</text>
+<text x="40" y="809" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">keep a copy of your</text>
+<text x="40" y="832" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">records.</text>
+<text x="25" y="917" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" fill="#64746F" text-anchor="start">No account. No uploads.</text>
+<text x="275" y="52" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="start">PERSONAL WARRANTY WORKSPACE</text>
+<text x="1394" y="52" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="500" fill="#64746F" text-anchor="end">MONDAY, 14 DEC 2026</text>
+<text x="275" y="116" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="700" fill="#172F3A" text-anchor="start">Front-load washing machine</text>
+<text x="275" y="150" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#64746F" text-anchor="start">Home appliances  /  HomeWorks</text>
+<text x="275" y="182" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#186A59" text-anchor="start">‹  Back to My Products</text>
+<rect x="275" y="209" width="1117" height="187" rx="16" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<rect x="301" y="238" width="119.0" height="30" rx="15" fill="#FFF1D6" stroke="none" stroke-width="1"/>
+<text x="315" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#8B530E" text-anchor="start">Expiring Soon</text>
+<text x="301" y="314" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="700" fill="#172F3A" text-anchor="start">18 days left</text>
+<text x="301" y="354" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#64746F" text-anchor="start">Estimated coverage ends 01 Jan 2027</text>
+<rect x="1210" y="252" width="156" height="44" rx="9" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="1288.0" y="280" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Edit product</text>
+<rect x="275" y="422" width="692" height="425" rx="16" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="460" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" fill="#172F3A" text-anchor="start">Warranty details</text>
+<text x="301" y="507" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Purchase date</text>
+<text x="938" y="507" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="500" fill="#172F3A" text-anchor="end">01 Jan 2025</text>
+<line x1="301" y1="524" x2="939" y2="524" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="553" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Warranty duration</text>
+<text x="938" y="553" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="500" fill="#172F3A" text-anchor="end">24 months</text>
+<line x1="301" y1="570" x2="939" y2="570" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="599" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Estimated expiration</text>
+<text x="938" y="599" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="500" fill="#172F3A" text-anchor="end">01 Jan 2027</text>
+<line x1="301" y1="616" x2="939" y2="616" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="645" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Purchase channel</text>
+<text x="938" y="645" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="500" fill="#172F3A" text-anchor="end">Appliance store</text>
+<line x1="301" y1="662" x2="939" y2="662" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="691" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Price (your currency)</text>
+<text x="938" y="691" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="500" fill="#172F3A" text-anchor="end">3299.00</text>
+<line x1="301" y1="708" x2="939" y2="708" stroke="#DCE4DE" stroke-width="1"/>
+<text x="301" y="758" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="start">NOTES</text>
+<text x="301" y="786" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#172F3A" text-anchor="start">Fictional demo record. After-sales contact: see the original retailer receipt.</text>
+<rect x="991" y="422" width="401" height="239" rx="16" fill="#E8F2ED" stroke="none" stroke-width="1"/>
+<text x="1015" y="459" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" fill="#172F3A" text-anchor="start">Your reminder period</text>
+<text x="1015" y="499" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#172F3A" text-anchor="start">30 days before expiry</text>
+<text x="1015" y="536" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">Change the reminder period through Edit</text>
+<text x="1015" y="559" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">product. Status updates immediately after</text>
+<text x="1015" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">saving.</text>
+<rect x="1015" y="595" width="175" height="44" rx="9" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="1102.5" y="623" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#172F3A" text-anchor="middle">Edit reminder</text>
+<rect x="991" y="683" width="401" height="164" rx="14" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1013" y="715" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" fill="#172F3A" text-anchor="start">Estimated, not guaranteed</text>
+<text x="1013" y="742" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">The seller or manufacturer determines</text>
+<text x="1013" y="765" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">eligibility. Keep your purchase evidence and</text>
+<text x="1013" y="788" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#64746F" text-anchor="start">review the original warranty terms.</text>
+<text x="275" y="893" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#AE3E3E" text-anchor="start">Delete product</text>
+<text x="408" y="893" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" fill="#64746F" text-anchor="start">You will be asked to confirm.</text>
+<text x="270" y="940" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" fill="#64746F" text-anchor="start">STATIC INTERFACE DESIGN  /  Fictional sample data  /  Illustrative date: 14 Dec 2026</text>
+</svg>

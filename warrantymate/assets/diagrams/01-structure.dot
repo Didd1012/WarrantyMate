@@ -1,0 +1,36 @@
+digraph Architecture {
+rankdir=TB;
+graph [fontname="DejaVu Sans", bgcolor="white", pad="0.3", nodesep="0.38", ranksep="0.65", dpi=190];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, margin="0.17,0.12", fillcolor="#F1F6F4", color="#C5D7D0", fontcolor="#183A35", penwidth=1.1];
+edge [fontname="DejaVu Sans", fontsize=10, color="#5E756D", fontcolor="#425D53", arrowsize=0.7, penwidth=1.1];
+user [label="Individual user
+Keyboard / pointer / touch", fillcolor="#173F36", fontcolor="white"];
+subgraph cluster_browser {
+label="WARRANTYMATE · BROWSER APPLICATION"; labelloc="t"; labeljust="l"; color="#ABC4BA"; style="rounded"; fontname="DejaVu Sans"; fontsize=13;
+ui [label="Presentation and navigation
+Dashboard / products / details
+Add and edit / backup
+Level 2 design previews", fillcolor="#E7F1ED"];
+interaction [label="Interaction controller
+Routes and visible state
+Search / filters / sorting
+Confirmations and feedback"];
+core [label="Domain and validation functions
+Validate record and backup
+Estimate date and status
+Serialize JSON / CSV"];
+storage [label="Local persistence
+localStorage
+Same origin and profile
+Report failed writes", fillcolor="#FFF2D7", color="#DBBF7B"];
+ui -> interaction [label="actions / visible state", dir=both];
+interaction -> core [label="validate / derive", dir=both];
+interaction -> storage [label="load / committed writes", dir=both];
+{rank=same; core; storage;}
+}
+files [label="User-controlled local files
+JSON backup and restore · CSV export", fillcolor="#EAF0F8", color="#BDCDE0"];
+user -> ui [label="opens and interacts"];
+core -> files [label="JSON import / export
+CSV export", dir=both];
+}

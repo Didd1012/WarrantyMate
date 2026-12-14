@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d3b">
+  <meta name="description" content="WarrantyMate helps you organize personal warranty records and notice approaching deadlines. Your records stay in your browser.">
+  <title>WarrantyMate · Your warranties, in one place</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23173d3b'/%3E%3Cpath d='M11 12l4 17 5-10 5 10 4-17' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div id="app"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <form method="dialog" id="dialog-form">
+      <div id="dialog-content"></div>
+      <div class="dialog-actions">
+        <button class="button button-secondary" value="cancel" autofocus>Cancel</button>
+        <button class="button button-danger" id="dialog-confirm" value="confirm">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript><main class="noscript"><h1>WarrantyMate needs JavaScript</h1><p>Enable JavaScript to manage your warranty records. Your data is stored in this browser.</p></main></noscript>
+</body>
+</html>

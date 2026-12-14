@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="960" viewBox="0 0 414 960">
+<rect width="414" height="960" fill="#F7F7F2"/>
+<rect x="0" y="0" width="414" height="82" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="18" y="21" width="36" height="39" rx="10" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="36" y="48" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">W</text>
+<text x="66" y="45" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#172F3A" text-anchor="start">WarrantyMate</text>
+<text x="66" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="400" fill="#64746F" text-anchor="start">Saved on this device</text>
+<text x="18" y="122" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#172F3A" text-anchor="start">Your warranties,</text>
+<text x="18" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#172F3A" text-anchor="start">at a glance.</text>
+<text x="18" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">Monday, 14 December 2026</text>
+<rect x="18" y="212" width="378" height="44" rx="9" fill="#186A59" stroke="none" stroke-width="1"/>
+<text x="207.0" y="240" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Add Product</text>
+<rect x="18" y="278" width="181" height="83" rx="11" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="34" y="305" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">Total</text>
+<text x="34" y="343" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#172F3A" text-anchor="start">6</text>
+<rect x="215" y="278" width="181" height="83" rx="11" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="231" y="305" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">Active</text>
+<text x="231" y="343" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#172F3A" text-anchor="start">2</text>
+<rect x="18" y="377" width="181" height="83" rx="11" fill="#FFF1D6" stroke="#DCE4DE" stroke-width="1"/>
+<text x="34" y="404" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">Expiring</text>
+<text x="34" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#172F3A" text-anchor="start">3</text>
+<rect x="215" y="377" width="181" height="83" rx="11" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="231" y="404" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">Expired</text>
+<text x="231" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#172F3A" text-anchor="start">1</text>
+<text x="18" y="505" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#172F3A" text-anchor="start">Needs your attention</text>
+<rect x="18" y="528" width="378" height="124" rx="12" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="34" y="558" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#172F3A" text-anchor="start">Everyday smartwatch</text>
+<text x="34" y="583" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">16 Dec 2026</text>
+<rect x="34" y="603" width="119.0" height="30" rx="15" fill="#FFF1D6" stroke="none" stroke-width="1"/>
+<text x="48" y="623" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#8B530E" text-anchor="start">Expiring Soon</text>
+<text x="377" y="626" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#8B530E" text-anchor="end">2 days left</text>
+<rect x="18" y="668" width="378" height="124" rx="12" fill="#FFFFFF" stroke="#DCE4DE" stroke-width="1"/>
+<text x="34" y="698" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#172F3A" text-anchor="start">Wireless earbuds</text>
+<text x="34" y="723" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#64746F" text-anchor="start">19 Dec 2026</text>
+<rect x="34" y="743" width="119.0" height="30" rx="15" fill="#FFF1D6" stroke="none" stroke-width="1"/>
+<text x="48" y="763" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#8B530E" text-anchor="start">Expiring Soon</text>
+<text x="377" y="766" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" fill="#8B530E" text-anchor="end">5 days left</text>
+<text x="18" y="821" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" fill="#64746F" text-anchor="start">In-app reminders only. Back up your records.</text>
+<rect x="0" y="850" width="414" height="80" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="850" x2="414" y2="850" stroke="#DCE4DE" stroke-width="1"/>
+<text x="41" y="880" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#186A59" text-anchor="middle">01</text>
+<text x="41" y="906" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#186A59" text-anchor="middle">Dashboard</text>
+<text x="124" y="880" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">02</text>
+<text x="124" y="906" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="middle">My products</text>
+<text x="207" y="880" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">+</text>
+<text x="207" y="906" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="middle">Add</text>
+<text x="290" y="880" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">03</text>
+<text x="290" y="906" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="middle">Backups</text>
+<text x="373" y="880" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#64746F" text-anchor="middle">04</text>
+<text x="373" y="906" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" fill="#64746F" text-anchor="middle">Previews</text>
+<text x="18" y="946" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="400" fill="#64746F" text-anchor="start">STATIC DESIGN • 14 DEC 2026</text>
+</svg>
